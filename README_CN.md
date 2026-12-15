@@ -1,8 +1,6 @@
 # ESP32-P4-Ultra
 [English](/README.md)
 
-<img alt="ESP32-P4-Ultra 正面" src="images/%E6%AD%A3%E9%9D%A2%281%29.png" />
-<img alt="ESP32-P4-Ultra 背面" src="images/%E8%83%8C%E9%9D%A2.png" />
 
 ## 1. 简介
 ESP32-P4-Ultra 是 VIEWE 基于 ESP32-P4 芯片设计的一款高性能开发板，采用双核 RISC-V 处理器。ESP32-P4 v3.2 搭载双核 400MHz RISC-V 处理器，最高支持 32MB PSRAM。此外，ESP32-P4（v3.2）支持 SPI、I2S、I2C、LED PWM、MCPWM、RMT、ADC、UART 和 TWAI™ 等常用外设，还支持 USB OTG 2.0 HS、MIPI-CSI/DSI、H.264 编码器、以太网和 SDIO Host 3.0 等高速连接，能充分满足嵌入式应用在人机界面支持、边缘计算能力和 IO 连接特性方面提出的更高要求，也能满足客户对低成本、高性能、低功耗多媒体产品的开发需求。
