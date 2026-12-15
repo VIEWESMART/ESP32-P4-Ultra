@@ -13,8 +13,6 @@
 
 </div>
 
-<img alt="ESP32-P4-Ultra front" src="images/%E6%AD%A3%E9%9D%A2%281%29.png" />
-<img alt="ESP32-P4-Ultra back" src="images/%E8%83%8C%E9%9D%A2.png" />
 
 ## 1.Introduction
 
