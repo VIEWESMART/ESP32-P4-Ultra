@@ -221,13 +221,13 @@ static void lcd_cam_task(void *arg)
 	//    else if (mipidev.id == 0x9881c10)                          /* 10.1寸800P ILI9881C屏幕参数 */
 	//    {
 	//    }
-	//    适配1024x600屏幕的摄像头显示配置（支持OV5647等摄像头）
+	//    摄像头预览：按 lcddev 分辨率缩放并居中（支持 OV5647 等）
 	{
 		/* 获取摄像头输出尺寸 */
 		uint32_t cam_width = format.fmt.pix.width;
 		uint32_t cam_height = format.fmt.pix.height;
 		
-		/* 计算缩放因子以适配1024x600屏幕 */
+		/* 计算缩放因子以适配当前 LCD 分辨率 */
 		float scale_x = (float)lcddev.width / (float)cam_width;
 		float scale_y = (float)lcddev.height / (float)cam_height;
 		
@@ -261,8 +261,8 @@ static void lcd_cam_task(void *arg)
 			.in.srm_cm          = PPA_SRM_COLOR_MODE_RGB565,   /* 输入图片的色彩模式 */
 			.out.buffer         = draw_buffer,                 /* 输出块的数据源 */
 			.out.buffer_size    = ALIGN_UP_BY(lcddev.height * lcddev.width * 16 / 8, data_cache_line_size),   /* 数据源大小 */
-			.out.pic_w          = lcddev.width,                /* 输出块的宽度(1024) */
-			.out.pic_h          = lcddev.height,               /* 输出块的高度(600) */
+			.out.pic_w          = lcddev.width,                /* 输出块宽度(整屏) */
+			.out.pic_h          = lcddev.height,               /* 输出块高度(整屏) */
 			.out.block_offset_x = offset_x,                    /* 输出图片的X方向偏移（居中） */
 			.out.block_offset_y = offset_y,                     /* 输出图片的Y方向偏移（居中） */
 			.out.srm_cm         = PPA_SRM_COLOR_MODE_RGB565,   /* 输出图片的色彩模式 */

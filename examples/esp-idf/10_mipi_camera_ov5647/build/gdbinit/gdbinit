@@ -1,0 +1,2 @@
+source E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/gdbinit/symbols
+source E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/gdbinit/connect

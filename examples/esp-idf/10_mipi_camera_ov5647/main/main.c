@@ -91,11 +91,11 @@ void app_main(void)
     //---------------DSI Init------------------//
     example_dsi_resource_alloc(&mipi_dsi_bus, &mipi_dbi_io, &mipi_dpi_panel, &frame_buffer);
 
-    // 初始化LCD设备结构体（适配1024x600屏幕）
+    // 初始化LCD设备结构体（与 example_dsi_init_config.h / DSI 时序一致）
     lcddev.lcd_panel_handle = mipi_dpi_panel;      /* 设置LCD面板句柄 */
     lcddev.lcd_dbi_io = mipi_dbi_io;               /* 设置LCD DBI IO句柄 */
-    lcddev.width = 1024;                           /* 屏幕宽度 */
-    lcddev.height = 600;                           /* 屏幕高度 */
+    lcddev.width = EXAMPLE_MIPI_DSI_IMAGE_H_RES;   /* 屏幕宽度 */
+    lcddev.height = EXAMPLE_MIPI_DSI_IMAGE_V_RES;  /* 屏幕高度 */
     lcddev.ctrl.lcd_rst = -1;                      /* 复位引脚（由example_dsi处理） */
     lcddev.ctrl.lcd_bl = PIN_NUM_BK_LIGHT;         /* 背光引脚 */
     lcddev.dir = 1;                                /* 横屏模式 */

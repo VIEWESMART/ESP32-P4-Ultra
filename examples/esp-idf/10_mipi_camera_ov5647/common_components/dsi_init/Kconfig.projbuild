@@ -2,7 +2,7 @@ menu "Example DSI Configuration"
 
     choice EXAMPLE_LCD_PATTERN
         prompt "Select MIPI LCD model"
-        default EXAMPLE_LCD_PATTERN_EK79007
+        default EXAMPLE_LCD_PATTERN_ST7703
         help
             Select LCD controller model.
 
@@ -10,14 +10,19 @@ menu "Example DSI Configuration"
             bool "EK79007"
         config EXAMPLE_LCD_PATTERN_ILI9881C
             bool "ILI9881C"
+        config EXAMPLE_LCD_PATTERN_ST7703
+            bool "ST7703 (720x720)"
     endchoice
 
     choice EXAMPLE_MIPI_DSI_DISP_HRES
         bool "Set MIPI DSI horizontal resolution"
         default EXAMPLE_MIPI_DSI_DISP_HRES_800 if EXAMPLE_LCD_PATTERN_ILI9881C
         default EXAMPLE_MIPI_DSI_DISP_HRES_1024 if EXAMPLE_LCD_PATTERN_EK79007
+        default EXAMPLE_MIPI_DSI_DISP_HRES_720 if EXAMPLE_LCD_PATTERN_ST7703
         default EXAMPLE_MIPI_DSI_DISP_HRES_800
 
+        config EXAMPLE_MIPI_DSI_DISP_HRES_720
+            bool "720"
         config EXAMPLE_MIPI_DSI_DISP_HRES_800
             bool "800"
         config EXAMPLE_MIPI_DSI_DISP_HRES_1024
@@ -26,6 +31,7 @@ menu "Example DSI Configuration"
 
     config EXAMPLE_MIPI_DSI_DISP_HRES
         int
+        default 720 if EXAMPLE_MIPI_DSI_DISP_HRES_720
         default 800 if EXAMPLE_MIPI_DSI_DISP_HRES_800
         default 1024 if EXAMPLE_MIPI_DSI_DISP_HRES_1024
 
@@ -33,10 +39,13 @@ menu "Example DSI Configuration"
         bool "Set MIPI DSI vertical resolution"
         default EXAMPLE_MIPI_DSI_DISP_VRES_1280 if EXAMPLE_LCD_PATTERN_ILI9881C
         default EXAMPLE_MIPI_DSI_DISP_VRES_600 if EXAMPLE_LCD_PATTERN_EK79007
+        default EXAMPLE_MIPI_DSI_DISP_VRES_720 if EXAMPLE_LCD_PATTERN_ST7703
         default EXAMPLE_MIPI_DSI_DISP_VRES_1280
 
         config EXAMPLE_MIPI_DSI_DISP_VRES_600
             bool "600"
+        config EXAMPLE_MIPI_DSI_DISP_VRES_720
+            bool "720"
         config EXAMPLE_MIPI_DSI_DISP_VRES_1280
             bool "1280"
     endchoice
@@ -44,6 +53,7 @@ menu "Example DSI Configuration"
     config EXAMPLE_MIPI_DSI_DISP_VRES
         int
         default 600 if EXAMPLE_MIPI_DSI_DISP_VRES_600
+        default 720 if EXAMPLE_MIPI_DSI_DISP_VRES_720
         default 1280 if EXAMPLE_MIPI_DSI_DISP_VRES_1280
 
     config EXAMPLE_MIPI_DSI_DISP_USE_DMA2D

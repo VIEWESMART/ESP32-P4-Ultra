@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='e:\github\ESP32-P4-Ultra\examples\esp-idf\10_mipi_camera_ov5647\sdkconfig' -DCCACHE_ENABLE=1 E:\github\ESP32-P4-Ultra\examples\esp-idf\10_mipi_camera_ov5647

@@ -1,0 +1,7 @@
+source "D:/Espressif/frameworks/esp-idf-v5.5.3/components/bootloader/Kconfig.projbuild"
+source "D:/Espressif/frameworks/esp-idf-v5.5.3/components/esp_app_format/Kconfig.projbuild"
+source "D:/Espressif/frameworks/esp-idf-v5.5.3/components/esp_rom/Kconfig.projbuild"
+source "D:/Espressif/frameworks/esp-idf-v5.5.3/components/esptool_py/Kconfig.projbuild"
+source "D:/Espressif/frameworks/esp-idf-v5.5.3/components/partition_table/Kconfig.projbuild"
+source "E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/main/Kconfig.projbuild"
+source "E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/common_components/dsi_init/Kconfig.projbuild"

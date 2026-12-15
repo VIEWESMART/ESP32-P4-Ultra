@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/CMakeFiles/bootloader
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/CMakeFiles/bootloader.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/CMakeFiles/bootloader-complete.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/github/ESP32-P4-Ultra/examples/esp-idf/10_mipi_camera_ov5647/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
