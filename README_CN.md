@@ -106,48 +106,16 @@ MX1.25 2P 连接器，支持 8Ω 2W 扬声器
 6.8-400x1280（不带触摸长条屏）、
 10.1-440x1920（带触摸长条屏）
 
-### 2.2 GPIO定义
-
-| 引脚编号 | 功能 | 引脚编号 | 功能 |
-| --- | --- | --- | --- |
-| GPIO2 | LCD-TE | GPIO29 | GPIO29 |
-| GPIO3 | LCD-RESET | GPIO30 | GPIO30 |
-| GPIO4 | EN-LCM1V8 | GPIO31 | I2S-CTRL |
-| GPIO5 | EN-LCM3V3 | GPIO32 | I2S-LRCLK |
-| GPIO6 | C6-WP | GPIO33 | I2S-BCLK |
-| GPIO7 | I2C-SDA | GPIO34 | I2S-SDATA |
-| GPIO8 | I2C-SCL | GPIO35 | GPIO35 |
-| GPIO9 | GPIO9 | GPIO36 | GPIO36 |
-| GPIO10 | GPIO10 | GPIO37 | UART0-RX |
-| GPIO11 | GPIO11 | GPIO38 | UART0-TX |
-| GPIO12 | GPIO12 | GPIO39 | SD1-D0 |
-| GPIO13 | GPIO13 | GPIO40 | SD1-D1 |
-| GPIO14 | SD3-D0 | GPIO41 | SD1-D2 |
-| GPIO15 | SD3-D1 | GPIO42 | SD1-D3 |
-| GPIO16 | SD3-D2 | GPIO43 | SD1-CLK |
-| GPIO17 | SD3-D3 | GPIO44 | SD1-CMD |
-| GPIO18 | SD3-CLK | GPIO45 | SD1-PWRn |
-| GPIO19 | SD3-CMD | GPIO46 | GPIO46 |
-| GPIO20 | LCD-VSP | GPIO47 | GPIO47 |
-| GPIO21 | LCD-BL-EN | GPIO48 | GPIO48 |
-| GPIO22 | GPIO22 | GPIO49 | GPIO49 |
-| GPIO23 | GPIO23 | GPIO50 | GPIO50 |
-| GPIO24 | CTP-RST | GPIO51 | GPIO51 |
-| GPIO25 | CTP-INT | GPIO52 | GPIO52 |
-| GPIO26 | MIC-CLK | GPIO53 | PA-CTRL |
-| GPIO27 | MIC-DATA | GPIO54 | C6-CHIP-PU |
-| GPIO28 | GPIO28 |  |  |
-
-### 2.3 GPIO简介
+### 2.2 GPIO简介
 <img alt="pin_introduction" src="images/pin_introduction.png" />
 
-### 2.4 硬件版本
+### 2.3 硬件版本
 1. ESP32-P4-VIEWE-Mini 1.0：已停售。
 2. ESP32-P4-VIEWE-Mini 2.0：在上一版本基础上增加了麦克风和扬声器，并将 Wi-Fi 模组 C6 改为芯片。
 3. ESP32-P4-VIEWE-Mini 2.1：优化了布局。
 4. ESP32-P4-Ultra 202611：P4 芯片由 1.3 版本升级到 3.2 版本。
 
-### 2.5 开发板配件
+### 2.4 开发板配件
 ESP32-P4-Ultra 可选配以下配件：
 
 - 显示屏及其配件（可选）
@@ -164,7 +132,9 @@ ESP32-P4-Ultra 可选配以下配件：
   - 摄像头排线
 
 ## 3.功能框图
-ESP32-P4-Ultra的主要组件及连接方式见规格书中的功能框图。
+ESP32-P4-Ultra的主要组件及连接方式如下图所示：
+
+<img alt="ESP32-P4-Ultra 功能框图" src="images/ESP32-P4-Ultra-block-diagram.png" />
 
 > [!NOTE]
 > 这块电路板是基础的版本，没有外部以太网、USB 2.0 等接口。音频部分由 MSM261DHT006 数字麦克风和 NS4168 功放组成。我们会将引脚引出，之后可以直接插入扩展板，也为大家预留了更多创意的可能。

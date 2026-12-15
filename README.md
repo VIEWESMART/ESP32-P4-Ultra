@@ -125,48 +125,16 @@ For use with VIEWE screens, e.g.:
 6.8-400x1280 (No Touch Long screen)、
 10.1-440x1920 (With Touch Long screen)
 
-### 2.2 GPIO Definition
-
-| Pin NO. | FUNCTION | Pin NO. | FUNCTION |
-| --- | --- | --- | --- |
-| GPIO2 | LCD-TE | GPIO29 | GPIO29 |
-| GPIO3 | LCD-RESET | GPIO30 | GPIO30 |
-| GPIO4 | EN-LCM1V8 | GPIO31 | I2S-CTRL |
-| GPIO5 | EN-LCM3V3 | GPIO32 | I2S-LRCLK |
-| GPIO6 | C6-WP | GPIO33 | I2S-BCLK |
-| GPIO7 | I2C-SDA | GPIO34 | I2S-SDATA |
-| GPIO8 | I2C-SCL | GPIO35 | GPIO35 |
-| GPIO9 | GPIO9 | GPIO36 | GPIO36 |
-| GPIO10 | GPIO10 | GPIO37 | UART0-RX |
-| GPIO11 | GPIO11 | GPIO38 | UART0-TX |
-| GPIO12 | GPIO12 | GPIO39 | SD1-D0 |
-| GPIO13 | GPIO13 | GPIO40 | SD1-D1 |
-| GPIO14 | SD3-D0 | GPIO41 | SD1-D2 |
-| GPIO15 | SD3-D1 | GPIO42 | SD1-D3 |
-| GPIO16 | SD3-D2 | GPIO43 | SD1-CLK |
-| GPIO17 | SD3-D3 | GPIO44 | SD1-CMD |
-| GPIO18 | SD3-CLK | GPIO45 | SD1-PWRn |
-| GPIO19 | SD3-CMD | GPIO46 | GPIO46 |
-| GPIO20 | LCD-VSP | GPIO47 | GPIO47 |
-| GPIO21 | LCD-BL-EN | GPIO48 | GPIO48 |
-| GPIO22 | GPIO22 | GPIO49 | GPIO49 |
-| GPIO23 | GPIO23 | GPIO50 | GPIO50 |
-| GPIO24 | CTP-RST | GPIO51 | GPIO51 |
-| GPIO25 | CTP-INT | GPIO52 | GPIO52 |
-| GPIO26 | MIC-CLK | GPIO53 | PA-CTRL |
-| GPIO27 | MIC-DATA | GPIO54 | C6-CHIP-PU |
-| GPIO28 | GPIO28 |  |  |
-
-### 2.3 GPIO Introduction
+### 2.2 GPIO Introduction
 <img alt="pin_introduction" src="images/pin_introduction.png" />
 
-### 2.4 Hardware Version
+### 2.3 Hardware Version
 1. ESP32-P4-VIEWE-Mini 1.0: No longer for sale.
 2. ESP32-P4-VIEWE-Mini 2.0: Added a microphone and a speaker to the previous version, and replaced the WIFI module C6 with a chip.
 3. ESP32-P4-VIEWE-Mini 2.1: The layout has been optimized.
 4. ESP32-P4-Ultra 202611: The P4 chip has been upgraded from version 1.3 to version 3.2.
 
-### 2.5 Development Board Accessories
+### 2.4 Development Board Accessories
 The following optional accessories are available for the ESP32-P4-Ultra:
 
 - Display and its accessories (optional)
@@ -183,7 +151,9 @@ The following optional accessories are available for the ESP32-P4-Ultra:
   - Camera cable
 
 ## 3.Functional Block Diagram
-The main components and connection methods of the ESP32-P4-Ultra are shown in the specification.
+The main components and connection methods of the ESP32-P4-Ultra are shown in the following figure:
+
+<img alt="ESP32-P4-Ultra functional block diagram" src="images/ESP32-P4-Ultra-block-diagram.png" />
 
 > [!NOTE]
 > This board is the most basic version, and there are no external Ethernet, USB 2.0, etc. The audio part consists of a MSM261DHT006 digital microphone and an NS4168 amplifier. We will lead out the pin and can directly insert the expansion board later, and also reserve more creative possibilities for everyone
