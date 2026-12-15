@@ -211,7 +211,7 @@ We are working hard to prepare. If you need anything, please contact us.
 - [Gitee Repository](https://gitee.com/VIEWESMART/ESP32-P4-Ultra)
 
 ## 7.dimension drawing
-The dimension drawing is not available in this repository yet.
+![dimension drawing](images/Mechanical%20Drawing.png)
 
 ## 8.Technical support
 

@@ -192,7 +192,7 @@ ESP32-P4-Ultra的主要组件及连接方式如下图所示：
 - [Gitee 仓库](https://gitee.com/VIEWESMART/ESP32-P4-Ultra)
 
 ## 7.尺寸图
-本仓库暂未提供尺寸图。
+![dimension drawing](images/Mechanical%20Drawing.png)
 
 ## 8.技术支持
 
